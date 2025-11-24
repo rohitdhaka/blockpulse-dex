@@ -1,0 +1,5 @@
+{
+  "name": "BlockPulse DEX",
+  "description": "A high-fidelity React web interface concept for the BlockPulse decentralized exchange network. Features simulated P2P markets, order books, and an AI-powered trade assistant.",
+  "requestFramePermissions": []
+}
